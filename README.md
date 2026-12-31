@@ -38,7 +38,7 @@
 <h2>What I’m shipping</h2>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=gabrielelondero&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223002764%3Fu%3D0e4848a2ee17bb6272211d23ffc815f06e8e48ef%26v%3D4&items=Python%3A%3A6%20public%20repositories%7CGabrieleLondero%3A%3AFeatured%20project%7CImpact%3A%3A0%20stars%20%C2%B7%2011%20active%20days" width="100%" alt="Highlights" />
+  <img src="https://www.gitskins.com/api/section/highlights?username=gabrielelondero&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223002764%3Fu%3D0e4848a2ee17bb6272211d23ffc815f06e8e48ef%26v%3D4&items=Python%3A%3A6%20public%20repositories%7CSepCheck%3A%3AFeatured%20project%7CImpact%3A%3A0%20stars%20%C2%B7%2011%20active%20days" width="100%" alt="Highlights" />
 </p>
 
 <h2>Featured work</h2>
@@ -49,10 +49,10 @@
 <img src="https://www.gitskins.com/api/section/projects?username=gabrielelondero&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223002764%3Fu%3D0e4848a2ee17bb6272211d23ffc815f06e8e48ef%26v%3D4" width="100%" alt="Featured projects" />
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/GabrieleLondero/GabrieleLondero"><strong>GabrieleLondero</strong></a></h3>
-<p>A project built and shared in public.</p>
-<p><sub>⭐ 0 stars · 0 forks</sub></p>
-<p><a href="https://github.com/GabrieleLondero/GabrieleLondero">View project →</a></p>
+<h3><a href="https://github.com/GabrieleLondero/SepCheck"><strong>SepCheck</strong></a></h3>
+<p>Real-time ICU sepsis early-warning ML pipeline and interactive dashboard (PhysioNet 2019 · ELEVATE Summer School 2026)</p>
+<p><sub>Python · ⭐ 0 stars · 0 forks</sub></p>
+<p><a href="https://github.com/GabrieleLondero/SepCheck">View project →</a></p>
 </td>
 </tr>
 </table>
@@ -62,9 +62,9 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/GabrieleLondero/GabrieleLondero"><strong>GabrieleLondero</strong></a></h3>
-<p>A project built and shared in public.</p>
-<p><sub>Open source · ⭐ 0</sub></p>
+<h3><a href="https://github.com/GabrieleLondero/SepCheck"><strong>SepCheck</strong></a></h3>
+<p>Real-time ICU sepsis early-warning ML pipeline and interactive dashboard (PhysioNet 2019 · ELEVATE Summer School 2026)</p>
+<p><sub>Python · ⭐ 0</sub></p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/GabrieleLondero/Probe-Direction-Analysis"><strong>Probe-Direction-Analysis</strong></a></h3>
@@ -72,8 +72,8 @@
 <p><sub>Python · ⭐ 0</sub></p>
 </td>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/GabrieleLondero/SepCheck"><strong>SepCheck</strong></a></h3>
-<p>Real-time ICU sepsis early-warning ML pipeline and interactive dashboard (PhysioNet 2019 · ELEVATE Summer School 2026)</p>
+<h3><a href="https://github.com/GabrieleLondero/Detection-CoCo-Tests"><strong>Detection-CoCo-Tests</strong></a></h3>
+<p>YOLOv10n (Keras/kyolo) object detection experiments: NMS sweeps, from-scratch COCO mAP evaluation, and COCO128 fine-tuning</p>
 <p><sub>Python · ⭐ 0</sub></p>
 </td>
 </tr>
