@@ -6,7 +6,7 @@
 
 <h1>Gabriele Londero</h1>
 <p><strong>Computer Vision, 3D Perception &amp; Applied ML</strong></p>
-<p>AI &amp; Data Analytics student at University of Trieste · Autonomous Perception at Team Astreo (ERC 2027)</p>
+<p>AI &amp; Data Analytics student at University of Trieste · Perception &amp; Computer Vision Engineer at Team Astreo (ERC 2027)</p>
 
 <table width="100%">
 <tr>
